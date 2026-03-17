@@ -1,0 +1,23 @@
+# Core FastAPI dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.7
+
+# Authentication and security
+bcrypt==4.0.1
+python-jose==1.7.0
+python-multipart==0.0.6
+
+# Database and ORM
+alembic==1.13.1
+
+# Testing
+pytest==7.4.3
+httpx==0.25.1
+pytest-asyncio==0.21.1
+
+# Additional utilities
+python-dateutil==2.8.2
+pytz==2023.3

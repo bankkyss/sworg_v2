@@ -1,0 +1,23 @@
+# SWORG-v2 Dependencies
+
+# LangChain ecosystem
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+langgraph>=0.2.0
+
+# DeepAgents for multi-agent orchestration
+deepagents>=0.1.0
+
+# Docker support
+docker>=7.0.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Optional: For enhanced async support
+httpx>=0.25.0
+
+# Development
+pytest>=8.0.0
+pytest-asyncio>=0.23.0

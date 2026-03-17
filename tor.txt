@@ -1,0 +1,60 @@
+# Terms of Reference (TOR)
+# Sample Requirements for a Task Management System
+
+## Project Overview
+Build a Task Management System that allows users to create, assign, track, and complete tasks in a collaborative environment.
+
+## Functional Requirements
+
+### User Management
+1. Users can register with email and password
+2. Users can login and logout
+3. Users can view and edit their profile
+4. Users can reset their password via email
+
+### Task Management
+1. Users can create new tasks with title, description, due date, and priority
+2. Users can assign tasks to other users
+3. Users can update task status (To Do, In Progress, Done)
+4. Users can add comments to tasks
+5. Users can attach files to tasks
+6. Users can delete tasks they own
+
+### Project Management
+1. Users can create projects
+2. Users can add tasks to projects
+3. Users can invite other users to join projects
+4. Users can view project progress dashboard
+
+### Notifications
+1. Users receive notifications when assigned to a task
+2. Users receive notifications when a task is updated
+3. Users receive reminder notifications for upcoming due dates
+
+## Non-Functional Requirements
+
+### Performance
+1. API response time should be under 200ms for 95% of requests
+2. System should support up to 1000 concurrent users
+
+### Security
+1. Passwords must be hashed using bcrypt
+2. API must use JWT for authentication
+3. All endpoints must be rate-limited
+
+### Scalability
+1. System should be containerized with Docker
+2. Database should support horizontal scaling
+
+## Technology Preferences
+- Backend: Python with FastAPI
+- Database: PostgreSQL
+- Frontend: React (optional for this PoC)
+- Testing: pytest
+
+## Deliverables
+1. Complete backend API with all endpoints
+2. Database schema and migrations
+3. Unit tests with minimum 80% coverage
+4. Docker configuration for deployment
+5. API documentation (OpenAPI/Swagger)
